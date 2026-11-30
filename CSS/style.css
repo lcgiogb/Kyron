@@ -20,8 +20,6 @@ a {
     color: inherit;
 }
 
-
-
 /* CABEÇALHO */
 
 .header {
@@ -39,18 +37,6 @@ a {
 .logo {
     display: flex;
     align-items: center;
-}
-
-.logo-img {
-    height: 45px; /* Ajuste a altura máxima conforme desejado */
-    width: auto;
-    display: block;
-    object-fit: contain;
-}
-
-.logo {
-    display: flex;
-    align-items: center;
     gap: 10px;
     color: #ffffff;
     font-size: 18px;
@@ -58,6 +44,13 @@ a {
     font-weight: bold;
     padding-bottom: 8px;
     border-bottom: 2px solid #b20fe2;
+}
+
+.logo-img {
+    height: 45px;
+    width: auto;
+    display: block;
+    object-fit: contain;
 }
 
 .logo-icon {
@@ -189,9 +182,9 @@ a {
 .produto-texto {
     width: 440px;
     min-height: 330px;
-    background: transparent; /* Removido o fundo branco */
-    padding: 20px 0;         /* Ajustado o espaçamento */
-    border-radius: 0;        /* Removidos os cantos arredondados */
+    background: transparent;
+    padding: 20px 0;
+    border-radius: 0;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -304,17 +297,15 @@ a {
 
 /* KOISENSE */
 
-/* KOISENSE */
-
 .koisense {
     width: 100%;
     position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
     overflow: hidden;
+    padding: 0;
+    background: transparent;
 }
 
+.koisense > img,
 .koisense-bg-img {
     width: 100%;
     height: auto;
@@ -322,42 +313,31 @@ a {
     object-fit: cover;
 }
 
-.koisense-btn {
+.container-titulos-inicial {
     position: absolute;
-    right: 12%; /* Ajusta a posição horizontal no lado direito */
-    top: 50%; /* Centraliza verticalmente */
+    left: 3%;
+    top: 50%;
     transform: translateY(-50%);
     z-index: 2;
-    white-space: nowrap;
+    width: 550px;
+    text-align: left;
+    color: #ffffff;
 }
 
-/* Ajustes de Responsividade para o Botão da Koisense */
-@media (max-width: 850px) {
-    .koisense-btn {
-        right: 8%;
-        font-size: 15px;
-        padding: 12px 20px;
-    }
+#tituloSegundo,
+#tituloSegundo2 {
+    font-size: clamp(24px, 3vw, 42px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 0;
+    text-align: left;
 }
 
-@media (max-width: 450px) {
-    .koisense-btn {
-        right: 5%;
-        font-size: 11px;
-        padding: 8px 12px;
-        border-radius: 8px;
-    }
-}
-
-.koisense {
-    width: 100%;
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    overflow: hidden;
-    padding: 0; /* Remove os espaçamentos internos que criavam o fundo cinza */
-    background: transparent;
+#textoSegundo {
+    margin-top: 25px;
+    font-size: clamp(16px, 1.5vw, 21px);
+    line-height: 1.5;
+    margin-left: 0;
 }
 
 .koisense-texto {
@@ -377,8 +357,61 @@ a {
     margin-bottom: 30px;
 }
 
-.botao-verde {
+.koisense {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    padding: 0;
+    background: transparent;
+}
+
+.koisense-bg-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.koisense-conteudo-esquerda {
+    position: absolute;
+    left: 3%;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    width: 550px;
+    text-align: left;
+    color: white;
+}
+
+.container-titulos-inicial {
+    width: 100%;
+}
+
+#tituloSegundo,
+#tituloSegundo2 {
+    font-size: clamp(24px, 3vw, 42px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 0;
+    text-align: left;
+}
+
+#textoSegundo {
+    margin-top: 25px;
+    font-size: clamp(16px, 1.5vw, 21px);
+    line-height: 1.5;
+    margin-left: 0;
+    margin-bottom: 25px;
+}
+
+.koisense-btn {
     display: inline-block;
+    position: static;
+    transform: none;
+    white-space: nowrap;
+}
+
+.botao-verde {
     background: #00bf55;
     color: white;
     padding: 19px 32px;
@@ -391,7 +424,6 @@ a {
     background: #009f48;
     transform: translateY(-4px);
 }
-
 .logo-koisense {
     width: 520px;
     display: flex;
@@ -749,6 +781,22 @@ a {
         font-size: 19px;
     }
 
+    .container-titulos-inicial {
+        left: 5%;
+        width: 90%;
+    }
+
+    #tituloSegundo,
+    #tituloSegundo2 {
+        font-size: 28px;
+    }
+
+    .koisense-btn {
+        right: 8%;
+        font-size: 15px;
+        padding: 12px 20px;
+    }
+
     .logo-koisense {
         width: 100%;
         max-width: 380px;
@@ -889,6 +937,16 @@ a {
         font-size: 19px;
     }
 
+    .container-titulos-inicial {
+        left: 3%;
+        width: 94%;
+    }
+
+    #tituloSegundo,
+    #tituloSegundo2 {
+        font-size: 22px;
+    }
+
     .koisense-texto h2 {
         font-size: 27px;
     }
@@ -904,6 +962,13 @@ a {
     .botao-verde {
         font-size: 15px;
         padding: 14px 20px;
+    }
+
+    .koisense-btn {
+        right: 5%;
+        font-size: 11px;
+        padding: 8px 12px;
+        border-radius: 8px;
     }
 
     .sobre h2 {
